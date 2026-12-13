@@ -119,7 +119,7 @@ ISO 19011 稽核架構
 
 <p align="center">
 <b>Task 1: Audit Criteria<br/> (稽核準則)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Audit Criteria"/>
+<img src="https://i.imgur.com/5Bst7x9.png" height="80%" width="80%" alt="Audit Criteria"/>
 <br />
 * Selected ten Annex A controls, each with an audit focus, an evidence source and the reason it was chosen.<br/>
 選定 10 項附錄 A 控制，每項皆列出檢查重點、證據來源與選擇理由<br/>
@@ -129,7 +129,7 @@ ISO 19011 稽核架構
 <br />
 <br />
 <b>Task 2-1: Internal Audit Checklist, Controls 1-5<br/> (內部稽核檢查表：第 1 至 5 項)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Internal Audit Checklist Controls 1-5"/>
+<img src="https://i.imgur.com/9m3GmWE.png" height="80%" width="80%" alt="Internal Audit Checklist Controls 1-5"/>
 <br />
 * Linked every finding to a task in NS106 or NS201, and judged effectiveness and documentation separately.<br/>
 每項發現事項皆連結至 NS106 或 NS201 的對應 Task，並分別判斷有效性與文件化<br/>
@@ -139,7 +139,7 @@ ISO 19011 稽核架構
 <br />
 <br />
 <b>Task 2-2: Internal Audit Checklist, Controls 6-10<br/> (內部稽核檢查表：第 6 至 10 項)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Internal Audit Checklist Controls 6-10"/>
+<img src="https://i.imgur.com/6KbY0k3.png" height="80%" width="80%" alt="Internal Audit Checklist Controls 6-10"/>
 <br />
 * Recorded positive evidence within nonconforming controls, such as forward secrecy from the DHE key exchange.<br/>
 在不符合的控制中同時記錄正面證據，例如 DHE 金鑰交換提供的前向保密<br/>
@@ -149,7 +149,7 @@ ISO 19011 稽核架構
 <br />
 <br />
 <b>Task 3-1: Severity by Context<br/> (依情境評定嚴重度)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Severity by Context"/>
+<img src="https://i.imgur.com/4e6G9x3.png" height="80%" width="80%" alt="Severity by Context"/>
 <br />
 * Rated the severity of each finding against two standards, one for the lab as deployed and one for a production environment, <br/>and wrote the reason for every rating.<br/>
 每項發現事項皆分別依實驗環境與正式環境的標準評定嚴重度，<br/>並寫下每項評級的理由<br/>
@@ -162,7 +162,7 @@ ISO 19011 稽核架構
 <br />
 <br />
 <b>Task 3-2: Findings Summary<br/> (發現事項摘要)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Findings Summary"/>
+<img src="https://i.imgur.com/MQ6gC6Y.png" height="80%" width="80%" alt="Findings Summary"/>
 <br />
 * Counted four major and three minor nonconformities, two observations and one conforming control.<br/>
 共計四項重大不符合、三項輕微不符合、兩項觀察事項與一項符合<br/>
@@ -172,7 +172,7 @@ ISO 19011 稽核架構
 <br />
 <br />
 <b>Task 4: Corrective Action Plan<br/> (矯正行動計畫)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Corrective Action Plan"/>
+<img src="https://i.imgur.com/u2TX5HO.png" height="80%" width="80%" alt="Corrective Action Plan"/>
 <br />
 * Wrote seven corrective actions, each with a root cause, owner role, priority, target and verification method; <br/>priorities follow the production rating, because the actions describe how the design should be built in practice.<br/>
 撰寫七項矯正行動，每項皆包含根本原因、負責角色、優先順序、目標期限與驗證方式；<br/>優先順序依正式環境評級訂定，因為矯正行動描述的是此設計在實務上應有的做法<br/>
